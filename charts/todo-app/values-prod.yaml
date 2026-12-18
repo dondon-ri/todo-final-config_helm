@@ -1,0 +1,13 @@
+# prod (namespace todo-20233397-prod)
+environment: prod
+
+image:
+  repository: asia-northeast3-docker.pkg.dev/nawsayrihtoo-final-20233397/nawsayrihtoo-repo/todo-gemini-agent-final
+  tag: "final-20233397@sha256:24eb87d8107508b664550dee9bd23cf0f7d1674f53139c0c569459716705fd91"
+
+service:
+  type: LoadBalancer           # prod 만 외부 공개
+
+resources:
+  limits:
+    memory: 512Mi
