@@ -3,7 +3,7 @@ environment: prod
 
 image:
   repository: asia-northeast3-docker.pkg.dev/nawsayrihtoo-final-20233397/nawsayrihtoo-repo/todo-gemini-agent-final
-  tag: "final-20233397@sha256:24eb87d8107508b664550dee9bd23cf0f7d1674f53139c0c569459716705fd91"
+  tag: "b54981b0bda9c50304909c3fa2b2cec489f774bc@sha256:9ddea5e86b896bb8ca11bbac9b288025ac550b76f70481aabe8ecced935b1511"
 
 service:
   type: LoadBalancer           # prod 만 외부 공개
